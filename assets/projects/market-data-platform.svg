@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176">
+  <defs><clipPath id="r"><rect width="900" height="176" rx="12"/></clipPath><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f5a524"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs>
+  <g clip-path="url(#r)"><rect width="900" height="176" fill="#161b22"/><rect width="5" height="176" fill="url(#s)"/></g>
+  <rect x="0.5" y="0.5" width="899" height="175" rx="12" fill="none" stroke="#30363d"/>
+  <text x="78" y="88" text-anchor="middle" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" fill="none" stroke="#f5a524" stroke-width="1.4">01</text>
+  <text x="78" y="118" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1" fill="#8b949e">IN PROGRESS</text>
+  <line x1="150" y1="24" x2="150" y2="152" stroke="#30363d"/>
+  <line x1="712" y1="24" x2="712" y2="152" stroke="#30363d"/>
+  <text x="176" y="48" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#e6edf3">Market Data Platform</text>
+  <text x="176" y="70" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Independent project · Python</text>
+  <text x="176" y="100" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#f5a524">→ Raw API to model-ready data</text>
+  <text x="176" y="126" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">Automated ingestion from a public REST API (30 years of daily data,</text>
+  <text x="176" y="143" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9">paginated past the row cap), cleaning and features. Modelling next.</text>
+  <text x="736" y="48" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#8b949e">STACK</text>
+  <text x="736" y="74" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9"><tspan fill="#f5a524">▸</tspan> Python</text>
+  <text x="736" y="95" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9"><tspan fill="#f5a524">▸</tspan> pandas</text>
+  <text x="736" y="116" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9"><tspan fill="#f5a524">▸</tspan> REST APIs</text>
+  <text x="736" y="137" font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#c9d1d9"><tspan fill="#f5a524">▸</tspan> scikit-learn</text>
+</svg>
